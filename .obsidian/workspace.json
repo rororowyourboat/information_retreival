@@ -1,0 +1,211 @@
+{
+  "main": {
+    "id": "d7af3a030c7d033a",
+    "type": "split",
+    "children": [
+      {
+        "id": "d777dec04db717cb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "446d871a1ab2fff7",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "canvas.canvas",
+                "viewState": {
+                  "x": 2120.468640852645,
+                  "y": 1084.2739683118,
+                  "zoom": 0.3116974193858781
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "canvas"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0d4ca10778843538",
+    "type": "split",
+    "children": [
+      {
+        "id": "95aa5d57f2741faa",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "56d3507643c2ccde",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c042f910aca5adf7",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "44a97369b7960d3b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "26b9f762ac43b2b3",
+    "type": "split",
+    "children": [
+      {
+        "id": "b5b67edd5b81f831",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "92187dce399ec27f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "canvas.canvas",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for canvas"
+            }
+          },
+          {
+            "id": "f24b5ff64d846c78",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "canvas.canvas",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from canvas"
+            }
+          },
+          {
+            "id": "3eae3a3b11721f03",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "314596b22e93d646",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "canvas.canvas",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of canvas"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "446d871a1ab2fff7",
+  "lastOpenFiles": [
+    "ebike Workflow.md",
+    "canvas.canvas",
+    "Contextual Workflows.md",
+    "00_Presentation_Flow/Presentation Flow.md",
+    "Pasted image 20251031193000.png",
+    "Pasted image 20251031192909.png",
+    "Pasted image 20251031192847.png",
+    "10_Design_Space/03 Central Design Question.md",
+    "10_Design_Space/01 Introduction.md",
+    "90_References/IR References.md",
+    "Templates/Concept Template.md",
+    "10_Design_Space/04 Retrieval as Decision.md",
+    "10_Design_Space/02 Attention & Context.md",
+    "10_Design_Space/11 Generation (RAG, GenIR).md",
+    "10_Design_Space/07 Query Landscape.md",
+    "10_Design_Space/08 Data Representation.md",
+    "10_Design_Space/09 Retrieval Techniques.md",
+    "Design Space.md",
+    "10_Design_Space/18 Implications for Automation.md",
+    "10_Design_Space/17 Systems & Evaluation.md",
+    "10_Design_Space/16 Post-retrieval Processing.md",
+    "10_Design_Space/15 Dynamic Retrieval Loop.md",
+    "10_Design_Space/14 Context Optimization.md",
+    "10_Design_Space/13 Chunking Strategies.md",
+    "Presentation flow.md",
+    "Templates",
+    "90_References",
+    "10_Design_Space/20 Conclusion.md",
+    "10_Design_Space/19 Design Principles.md",
+    "10_Design_Space/12 Metadata & Summarization.md",
+    "10_Design_Space/10 Reranking.md",
+    "10_Design_Space",
+    "00_Presentation_Flow"
+  ]
+}
