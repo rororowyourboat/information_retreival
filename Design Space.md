@@ -2,6 +2,8 @@
 
 This is the MOC for the information retrieval design space. It mirrors the presentation structure and links to focused topic notes.
 
+The design space is grounded in an epistemic framework: all retrieval is structured loss, operating across a stack from raw system reality through data capture, information structuring, purpose-relative projection, and knowledge construction. See [[10_Design_Space/00 Epistemic Foundations]] for the full treatment.
+
 - Presentation: [[00_Presentation_Flow/Presentation Flow]]
 
 ## Overview
@@ -51,6 +53,7 @@ graph LR
 
 ## Sections
 
+- [[10_Design_Space/00 Epistemic Foundations]]
 - [[10_Design_Space/01 Introduction]]
 - [[10_Design_Space/02 Attention & Context]]
 - [[10_Design_Space/03 Central Design Question]]
